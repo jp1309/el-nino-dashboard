@@ -15,7 +15,7 @@
       },
       "roni": {
         "url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
-        "sha256": "1297887f581b6190e459cbbf8bdec9a703ff65c1a229e2de4dd94285254f35c8",
+        "sha256": "e7aa56a9c7e0cc9d00ea94ab7cf4f8c8649b48529c6e3687f7fe5d982b1ca71b",
         "latest_observation": "2026-09-15"
       }
     }
@@ -40,7 +40,7 @@
       "date": "2026-09-15",
       "season": "ASO",
       "year": 2026,
-      "value": 1.97,
+      "value": 2.01,
       "classification": "warm",
       "consecutive_seasons": 4
     }
@@ -40972,7 +40972,7 @@
       "date": "2026-09-15",
       "season": "ASO",
       "year": 2026,
-      "value": 1.97
+      "value": 2.01
     }
   ]
 }
