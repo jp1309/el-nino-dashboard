@@ -2362,3 +2362,4 @@ Weekly Relative SST data starts week centered on 9Sept1981
  11NOV2026         4.6        3.5        2.2        0.0
  18NOV2026         4.9        3.9        2.4        0.2
  25NOV2026         5.2        3.9        2.4        0.3
+ 02DEC2026         5.8        4.0        2.4        0.0

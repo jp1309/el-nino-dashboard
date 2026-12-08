@@ -1,17 +1,17 @@
 {
   "meta": {
     "title": "Temperatura del mar y El Niño",
-    "main_observation_date": "2026-11-25",
+    "main_observation_date": "2026-12-02",
     "sources": {
       "relative_weekly": {
         "url": "https://www.cpc.ncep.noaa.gov/data/indices/rel_wksst9120.txt",
-        "sha256": "9caf547fbd45d52e3de5273005f53da9ea9904dbeb3f26a97797a8ef7275ef46",
-        "latest_observation": "2026-11-25"
+        "sha256": "77a44e36b1e8766f1e859f0bc97fa153e4d9a298a35034b2ac6fa763fc45574b",
+        "latest_observation": "2026-12-02"
       },
       "absolute_weekly": {
         "url": "https://www.cpc.ncep.noaa.gov/data/indices/wksst9120.for",
-        "sha256": "e56c9adfbad12c648ba8355fd386f0fe182da3cac49b67314db71e8a1b7b05ea",
-        "latest_observation": "2026-11-25"
+        "sha256": "068dfa7ba0279b622a17ea3bb24b6fee5f145fa7fa69737431f1444ef3f394ed",
+        "latest_observation": "2026-12-02"
       },
       "roni": {
         "url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
@@ -22,19 +22,19 @@
   },
   "current": {
     "weekly": {
-      "date": "2026-11-25",
-      "nino12": 5.2,
-      "nino12_sst": 28.0,
-      "nino12_anom": 5.9,
-      "nino3": 3.9,
-      "nino3_sst": 29.8,
-      "nino3_anom": 4.7,
+      "date": "2026-12-02",
+      "nino12": 5.8,
+      "nino12_sst": 28.7,
+      "nino12_anom": 6.4,
+      "nino3": 4.0,
+      "nino3_sst": 30.0,
+      "nino3_anom": 4.9,
       "nino34": 2.4,
-      "nino34_sst": 30.1,
-      "nino34_anom": 3.4,
-      "nino4": 0.3,
-      "nino4_sst": 30.1,
-      "nino4_anom": 1.6
+      "nino34_sst": 30.2,
+      "nino34_anom": 3.5,
+      "nino4": 0.0,
+      "nino4_sst": 29.9,
+      "nino4_anom": 1.4
     },
     "roni": {
       "date": "2026-10-15",
@@ -35404,7 +35404,7 @@
     {
       "date": "2026-11-11",
       "nino12": 4.6,
-      "nino12_sst": 27.1,
+      "nino12_sst": 27.0,
       "nino12_anom": 5.4,
       "nino3": 3.5,
       "nino3_sst": 29.4,
@@ -35445,6 +35445,21 @@
       "nino4": 0.3,
       "nino4_sst": 30.1,
       "nino4_anom": 1.6
+    },
+    {
+      "date": "2026-12-02",
+      "nino12": 5.8,
+      "nino12_sst": 28.7,
+      "nino12_anom": 6.4,
+      "nino3": 4.0,
+      "nino3_sst": 30.0,
+      "nino3_anom": 4.9,
+      "nino34": 2.4,
+      "nino34_sst": 30.2,
+      "nino34_anom": 3.5,
+      "nino4": 0.0,
+      "nino4_sst": 29.9,
+      "nino4_anom": 1.4
     }
   ],
   "roni": [
