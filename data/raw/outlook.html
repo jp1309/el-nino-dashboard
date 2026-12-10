@@ -4,11 +4,9 @@
 <html>
 
 	<head>
-		<title>Climate Prediction Center - Official NOAA CPC ENSO Strength Probabilities</title>
+		<title>Extended Prediction Division &mdash; Official NOAA Relative Oceanic Ni&ntilde;o Index (RONI) Outlook</title>
 		<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
 		<meta name="DC.title" content="NOAA's Climate Prediction Center">
-		<meta name="DC.description" content="The CPC issues the official U.S. 8 to 14 day outlooks. These outlooks illustrate the probabilities of having above, normal, and below normal temperature and precipitation for the 6 to 10  day period, respectively.  The outlooks also include forecast 500 millibar heights for the 6 to 10  day period.">   <meta name="DC.date.reviewed" scheme="ISO8601" content="2005-12-12">
-		<meta name="DC.date.created" scheme="ISO8601" content="2001-01-01">
 		<meta name="DC.subject" content="Climate,Climate Prediction Center,National Weather Service,National Oceanic &amp; Atmospheric Administration,NOAA,El Ni&ntilde;o,La Ni&ntilde;a,ENSO,climate outlooks,El Ni&ntilde;o Advisory,La Ni&ntilde;a Advisory,droughts,hurricanes,Threats Assessment,Drought Assessment,Drought Monitor,CLimate Diagnostics Bulletin,6-10 day outlook,8-14 day outlook,6-10 day forecast,8-14 day forecast,MRF,UV Index,North Atlantic Oscillation,NAO,Pacific Decadal Oscillation,PDO,sea surface temperatures,SST,Palmer Drought Severity Index,African Desk,outlooks,expert assessments,monitoring,advisories,stratosphere,temperature,precipitation,snow cover,snowfall,soil moisture,OLR,ozone,degree days,CLIMATE,CLIMATE PredICTION center,EL Ni&ntilde;o,LA Ni&ntilde;a,CLIMATE OUTLOOKS,HURRICANES,ASSESSMENTS,SNOW,StrATOSPHERE,DROUGHT,OZONE,DEGREE DAYS">
 		<meta name="DC.format" content="text/html; charset=iso-8859-1">
 		<meta name="DC.language" scheme="DCTERMS.RFC1766" content="EN-US">
@@ -23,6 +21,8 @@
 		<link href="/favicon.ico" rel="shortcut icon">
     <link href="/cpc_common/bootstrap-icons-1.13.1/bootstrap-icons.min.css" type="text/css" rel="stylesheet">
 		<link href="/nwscwi/main.css" type="text/css" rel="stylesheet">
+
+    <link rel="stylesheet" href="/products/analysis_monitoring/enso/roni/css/archives-form.css">
 
     <style>
       html {
@@ -243,6 +243,9 @@
         background-color: #b7b9bd;
       }
 
+      .post-table-container {
+        padding: 1rem 0 4rem;
+      }
       #outlook-table-container,
       .post-table-container,
       .outlook-buttons {
@@ -279,7 +282,7 @@
       }
 
       .outlook-buttons {
-        margin: 1rem 0 2.5rem;
+        margin: 3rem 0 2.5rem;
       }
       .outlook-buttons a.button:nth-of-type(1) {
         margin-right: 0.125rem;
@@ -604,7 +607,7 @@
         
         <table id="outlook-table">
 
-          <caption>ENSO Outlook</caption>
+          <caption>Relative Oceanic Ni&ntilde;o Index (RONI) Outlook data for November 2026</caption>
           <tbody>
             <tr class="cell-headings">
               <th scope="col">Season</th><th scope="col">5%</th><th scope="col">15%</th><th scope="col">25%</th><th scope="col">50%</th><th scope="col">75%</th><th scope="col">85%</th><th scope="col">95%</th>            </tr>
@@ -623,46 +626,44 @@
 
 
     <div class="sidebar-right">
+
       <div class="archives-form-container">
-        <h3>Archives</h3>
-        <!--<form method="post" action="">-->
 
-        <form action="/products/analysis_monitoring/enso/roni/archives/" method="GET" class="enso-roni-archive" id="enso-roni-archive">
-          <div>
-            <label for="type">Type</label>
-            <select id="type" name="type">
-              <option value="outlook" selected>ENSO Outlook</option>
-              <option value="probabilities">ENSO Probabilities</option>
-              <option value="strengths">ENSO Strength Probabilities</option>
-            </select>
-          </div>
+        
 
-          <div>
-            <label for="month">Month</label>
-            <select id="month" name="month">
-              <!--<option value="04">April</option>
-              <option value="05">May</option>
-              <option value="06">June</option>
-              <option value="07">July</option>-->
-              <option value="08">August</option>
-              <option value="09" selected>September</option>
-            </select>
-          </div>
 
-          <div>
-            <label for="year">Year</label>
-            <select id="year" name="year">
-              <option value="2026">2026</option>
-            </select>
-          </div>
+  <h3>Archives</h3>
 
-          <div>
-            <input class="button get-archive" id="get-archive" type="submit" value="Submit">
-          </div>
-        </form>
+  <form action="/products/analysis_monitoring/enso/roni/archives/" method="GET" class="enso-archives-form" id="enso-archives-form" autocomplete="off">
+    <div>
+      <label for="type">Forecast Type</label>
+      <select id="type" name="type">
+        <option value=outlook selected>ENSO RONI Outlook</option><option value=probabilities>ENSO Probabilities</option><option value=strengths>ENSO Strength Probabilities</option>      </select>
+    </div>
+
+    <div>
+      <label for="year">Year</label>
+      <select id="year" name="year">
+      </select>
+    </div>
+
+    <div>
+      <label for="month">Month</label>
+      <select id="month" name="month">
+      </select>
+    </div>
+
+    <div>
+      <input class="button get-archive" id="get-archive" type="submit" value="Submit">
+    </div>
+  </form>
+
+  <script src="/products/analysis_monitoring/enso/roni/js/archive-options.js"></script>
 
       </div><!-- .archives-form-container -->
+
     </div><!-- .sidebar-right -->
+
 
   </div><!-- .outlook-row -->
 </div><!-- .outlook-container -->
@@ -678,6 +679,7 @@
 		</table>
 		<!-- -->
 	</body>
+
 	<footer>
 		<table width="100%">
 			<tbody>
@@ -739,24 +741,33 @@ Riverdale Park, MD 20737<br>				Page Author:<a href="https://www.cpc.ncep.noaa.g
 			</tbody>
 		</table>
 	</footer>
+  
+
   <script>
-    // Get the "Additional Information" button
-    let infoToggle = document.querySelector(".info-toggle");
+    document.addEventListener('DOMContentLoaded', function() {
+    
+      // Get the "Additional Information" button
+      let infoToggle = document.querySelector(".info-toggle");
 
-    // Add click event listener to the "Additional Information" button
-    infoToggle.addEventListener("click", function() {
-      // Toggle the "active" class on the clicked button
-      this.classList.toggle("active");
+      // If the infoToggle element is on the page...
+      if (infoToggle) {
+        // Add click event listener to the "Additional Information" button
+        infoToggle.addEventListener("click", function() {
+          // Toggle the "active" class on the clicked button
+          this.classList.toggle("active");
 
-      // Get the "Additional Information" info element 
-      let panel = document.querySelector(".info-panel");
+          // Get the "Additional Information" info element 
+          let panel = document.querySelector(".info-panel");
 
-      // Toggle the maxHeight style to show or hide the info panel
-      if (panel.style.maxHeight){
-        panel.style.maxHeight = null;
-      } else {
-        panel.style.maxHeight = panel.scrollHeight + "px";
+          // Toggle the maxHeight style to show or hide the info panel
+          if (panel.style.maxHeight){
+            panel.style.maxHeight = null;
+          } else {
+            panel.style.maxHeight = panel.scrollHeight + "px";
+          }
+        });
       }
+      
     });
   </script>
 </html>

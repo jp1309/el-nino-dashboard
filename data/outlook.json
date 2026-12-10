@@ -118,7 +118,7 @@
     "outlook": {
       "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/outlook/",
       "file": "data/raw/outlook.html",
-      "sha256": "967b2647af9c1d5226493d0f60c39dc8909210c8a8b56d138ffd2b1b2473080b"
+      "sha256": "dc93ff95541e9d58fe5add8cd145efe58c583bf7789030a3683d7de8e54193ab"
     },
     "advisory": {
       "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml",
