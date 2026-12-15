@@ -3,20 +3,20 @@
     "relative_weekly": {
       "url": "https://www.cpc.ncep.noaa.gov/data/indices/rel_wksst9120.txt",
       "file": "data/raw/rel_wksst9120.txt",
-      "sha256": "77a44e36b1e8766f1e859f0bc97fa153e4d9a298a35034b2ac6fa763fc45574b",
-      "bytes": 132389,
-      "records": 2361,
+      "sha256": "f1937a32b46593f8ef15d409c8a72bb548181df3bb3b1ae70590b659255d5939",
+      "bytes": 132445,
+      "records": 2362,
       "first_observation": "1981-09-09",
-      "latest_observation": "2026-12-02"
+      "latest_observation": "2026-12-09"
     },
     "absolute_weekly": {
       "url": "https://www.cpc.ncep.noaa.gov/data/indices/wksst9120.for",
       "file": "data/raw/wksst9120.for",
-      "sha256": "068dfa7ba0279b622a17ea3bb24b6fee5f145fa7fa69737431f1444ef3f394ed",
-      "bytes": 148983,
-      "records": 2362,
+      "sha256": "c1f5a62edb625c151327b16e3b64cae784f573a39aeae74f71f0ad98b90f93ad",
+      "bytes": 149046,
+      "records": 2363,
       "first_observation": "1981-09-02",
-      "latest_observation": "2026-12-02"
+      "latest_observation": "2026-12-09"
     },
     "roni": {
       "url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
