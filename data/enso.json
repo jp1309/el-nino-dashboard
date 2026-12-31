@@ -5,7 +5,7 @@
     "sources": {
       "relative_weekly": {
         "url": "https://www.cpc.ncep.noaa.gov/data/indices/rel_wksst9120.txt",
-        "sha256": "fab5f2cf35dcd3ebcf5603e348523e365297c6eb597d7c2e8b66643b63d61580",
+        "sha256": "1c41f99d510ce3a521ac5080978ad1cc7c64a2527f6fbd331f72ae3c00c1b325",
         "latest_observation": "2026-12-23"
       },
       "absolute_weekly": {
@@ -35466,7 +35466,7 @@
       "nino12": 5.8,
       "nino12_sst": 29.0,
       "nino12_anom": 6.4,
-      "nino3": 3.9,
+      "nino3": 4.0,
       "nino3_sst": 29.9,
       "nino3_anom": 4.8,
       "nino34": 2.4,

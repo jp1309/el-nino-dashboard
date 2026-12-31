@@ -3,7 +3,7 @@
     "relative_weekly": {
       "url": "https://www.cpc.ncep.noaa.gov/data/indices/rel_wksst9120.txt",
       "file": "data/raw/rel_wksst9120.txt",
-      "sha256": "fab5f2cf35dcd3ebcf5603e348523e365297c6eb597d7c2e8b66643b63d61580",
+      "sha256": "1c41f99d510ce3a521ac5080978ad1cc7c64a2527f6fbd331f72ae3c00c1b325",
       "bytes": 132557,
       "records": 2364,
       "first_observation": "1981-09-09",
